@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name" translatable="false">calculadora_imc</string>
+    <string name="name">Nome:</string>
+    <string name="age">Idade:</string>
+    <string name="height">Altura:</string>
+    <string name="weight">Peso:</string>
+    <string name="height2">Altura (m):</string>
+    <string name="weight2">Peso (kg):</string>
+    <string name="meter_simbol">m</string>
+    <string name="kilograma_simbol">kg</string>
+    <string name="imc_measurement">kg/m²</string>
+    <string name="classification">Classificação:</string>
+    <string name="report">Relatório Nutricional</string>
+    <string name="imc">IMC:</string>
+    <string name="back">Realizar novo Cálculo</string>
+    <string name="years_old">anos</string>
+</resources>
